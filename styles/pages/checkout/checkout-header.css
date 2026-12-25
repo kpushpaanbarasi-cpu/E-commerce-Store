@@ -26,9 +26,15 @@
   width: 150px;
 }
 
-.amazon-logo {
-  width: 100px;
-  margin-top: 12px;
+.trolly,.logo {
+  color: black;
+  font-size:20px;
+  text-decoration:none !important;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  
 }
 
 .amazon-mobile-logo {
@@ -44,7 +50,7 @@
     width: auto;
   }
 
-  .amazon-logo {
+  .logo {
     display: none;
   }
 

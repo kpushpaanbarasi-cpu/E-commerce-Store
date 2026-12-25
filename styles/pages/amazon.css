@@ -16,6 +16,10 @@
        display: grid; */
   grid-template-columns: repeat(8, 1fr);
 }
+.logo{
+  font-size:20px;
+  color:white;
+}
 
 /* @media is used to create responsive design (making the
    website look good on any screen size). This @media
@@ -50,6 +54,9 @@
 @media (max-width: 800px) {
   .products-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+  .logo{
+    display:none;
   }
 }
 
